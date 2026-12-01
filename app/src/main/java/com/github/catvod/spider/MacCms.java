@@ -226,7 +226,12 @@ public class MacCms extends Spider {
 
     private JSONObject listParams(String t, int page, JSONObject extra) throws Exception {
         JSONObject params = new JSONObject().put("ac", "videolist").put("t", t).put("pg", page).put("pagesize", PAGE_SIZE);
-        for (String key : extra.keySet()) params.put(key, extra.optString(key));
+        // Android 的 org.json 没有 keySet()，只能用 keys() 迭代
+        java.util.Iterator<String> keys = extra.keys();
+        while (keys.hasNext()) {
+            String key = keys.next();
+            params.put(key, extra.optString(key));
+        }
         return params;
     }
 
