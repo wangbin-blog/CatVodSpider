@@ -324,7 +324,7 @@ public class MacCms extends Spider {
     private JSONArray yearValues() throws Exception {
         JSONArray values = new JSONArray().put(new JSONObject().put("n", "全部").put("v", "all"));
         int year = Calendar.getInstance().get(Calendar.YEAR);
-        for (int i = 0; i < 6; i++) {
+        for (int i = 0; i < 20; i++) {
             String value = String.valueOf(year - i);
             values.put(new JSONObject().put("n", value).put("v", value));
         }
