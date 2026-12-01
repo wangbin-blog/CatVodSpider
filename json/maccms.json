@@ -1,5 +1,5 @@
 {
-  "spider": "https://github.com/wangbin-blog/CatVodSpider/raw/main/jar/custom_spider.jar",
+  "spider": "https://gh-proxy.com/https://github.com/wangbin-blog/CatVodSpider/raw/main/jar/custom_spider.jar",
   "sites": [
     {
       "key": "ffzy",
