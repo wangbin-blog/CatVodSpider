@@ -1,0 +1,36 @@
+{
+  "spider": "https://github.com/wangbin-blog/CatVodSpider/raw/main/jar/custom_spider.jar",
+  "sites": [
+    {
+      "key": "ffzy",
+      "name": "非凡影视",
+      "type": 3,
+      "api": "csp_MacCms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "http://api.ffzyapi.com/api.php/provide/vod/"
+    }
+  ],
+  "lives": [],
+  "doh": [
+    {
+      "name": "Google",
+      "url": "https://dns.google/dns-query",
+      "ips": [
+        "8.8.4.4",
+        "8.8.8.8"
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://cloudflare-dns.com/dns-query",
+      "ips": [
+        "1.1.1.1",
+        "1.0.0.1",
+        "2606:4700:4700::1111",
+        "2606:4700:4700::1001"
+      ]
+    }
+  ]
+}
